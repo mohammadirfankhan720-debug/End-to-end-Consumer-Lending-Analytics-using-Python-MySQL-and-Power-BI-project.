@@ -1,0 +1,451 @@
+ticket_id,customer_id,created_date,channel,ticket_text,resolution_hrs,csat_score
+TKT9000,C1047,2026-08-28,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,8.4,4
+TKT9001,C1231,2024-07-06,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,8.4,4
+TKT9002,C1146,2024-09-11,Phone,Order cancelled by merchant 10 days ago but EMI is still showing active!,3.9,2
+TKT9003,C1207,2024-09-10,Email,"EMI date is on 5th, salary comes on 10th, need due date change option.",2.2,3
+TKT9004,C1146,2024-08-31,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",24.3,1
+TKT9005,C1152,2024-11-02,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",26.5,1
+TKT9006,C1279,2026-07-21,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",62.5,1
+TKT9007,C1140,2026-07-20,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",26.7,3
+TKT9008,C1151,2025-01-18,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",5.0,4
+TKT9009,C1021,2024-08-07,In-App Chat,App crashes every time I try to pay my installment via UPI.,0.7,3
+TKT9010,C1254,2026-02-04,In-App Chat,App crashes every time I try to pay my installment via UPI.,76.1,2
+TKT9011,C1064,2025-11-12,Email,Paid full due yesterday but status still shows overdue and credit limit frozen.,7.5,1
+TKT9012,C1218,2026-09-11,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,6.7,4
+TKT9013,C1072,2024-05-05,Phone,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",42.6,2
+TKT9014,C1162,2024-11-09,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",15.8,4
+TKT9015,C1130,2024-12-08,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",4.4,3
+TKT9016,C1069,2024-04-29,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",39.6,4
+TKT9017,C1225,2024-06-26,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,90.3,5
+TKT9018,C1246,2025-04-27,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,1.6,5
+TKT9019,C1068,2025-09-07,Phone,"Want to close my account, customer care is not replying on chat since 3 days.",35.7,3
+TKT9020,C1107,2026-02-20,Email,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",8.9,3
+TKT9021,C1109,2024-04-05,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",13.4,1
+TKT9022,C1103,2025-08-13,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",44.3,5
+TKT9023,C1141,2024-05-30,Email,"EMI date is on 5th, salary comes on 10th, need due date change option.",65.3,2
+TKT9024,C1065,2024-12-26,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,5.5,1
+TKT9025,C1134,2026-02-22,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",4.3,2
+TKT9026,C1199,2026-09-03,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,1.5,1
+TKT9027,C1155,2026-09-05,Phone,App crashes every time I try to pay my installment via UPI.,14.9,3
+TKT9028,C1079,2026-03-04,Email,App crashes every time I try to pay my installment via UPI.,0.2,3
+TKT9029,C1250,2024-10-03,Phone,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",9.6,2
+TKT9030,C1087,2026-03-05,Phone,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",1.4,1
+TKT9031,C1241,2026-09-09,Phone,Paid full due yesterday but status still shows overdue and credit limit frozen.,9.4,5
+TKT9032,C1088,2024-06-06,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",0.7,4
+TKT9033,C1172,2025-05-30,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,32.5,4
+TKT9034,C1017,2025-08-13,Email,"EMI date is on 5th, salary comes on 10th, need due date change option.",4.2,2
+TKT9035,C1223,2026-05-18,Email,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",7.2,4
+TKT9036,C1294,2025-08-20,Phone,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",36.7,3
+TKT9037,C1219,2024-03-28,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",24.7,1
+TKT9038,C1234,2025-09-27,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,4.5,1
+TKT9039,C1248,2025-01-18,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",1.3,2
+TKT9040,C1052,2024-10-09,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,22.6,1
+TKT9041,C1015,2024-05-19,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,8.9,5
+TKT9042,C1112,2025-09-14,Email,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",26.1,1
+TKT9043,C1184,2025-06-01,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",10.6,2
+TKT9044,C1007,2025-11-04,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,7.6,2
+TKT9045,C1051,2024-08-23,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,10.8,2
+TKT9046,C1241,2025-08-04,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",24.8,3
+TKT9047,C1245,2026-03-19,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",41.9,1
+TKT9048,C1186,2025-05-31,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,0.9,4
+TKT9049,C1287,2025-04-27,Email,App crashes every time I try to pay my installment via UPI.,13.4,2
+TKT9050,C1092,2024-06-08,Phone,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",0.6,3
+TKT9051,C1106,2026-08-07,Phone,App crashes every time I try to pay my installment via UPI.,11.4,4
+TKT9052,C1013,2026-03-10,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",39.0,5
+TKT9053,C1146,2025-04-07,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,8.1,4
+TKT9054,C1119,2025-09-27,Phone,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",48.5,3
+TKT9055,C1203,2025-03-15,Phone,Paid full due yesterday but status still shows overdue and credit limit frozen.,17.9,2
+TKT9056,C1141,2025-08-13,Phone,Order cancelled by merchant 10 days ago but EMI is still showing active!,49.0,3
+TKT9057,C1115,2025-01-26,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",25.5,4
+TKT9058,C1152,2025-01-12,Phone,Order cancelled by merchant 10 days ago but EMI is still showing active!,2.0,5
+TKT9059,C1057,2025-12-13,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,4.7,1
+TKT9060,C1157,2025-08-19,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",9.0,2
+TKT9061,C1133,2026-03-10,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,3.4,4
+TKT9062,C1163,2024-05-28,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,12.3,2
+TKT9063,C1275,2025-10-25,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",11.5,2
+TKT9064,C1183,2025-07-24,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",56.3,2
+TKT9065,C1077,2024-04-11,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",10.2,3
+TKT9066,C1044,2026-08-02,Phone,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",27.7,5
+TKT9067,C1206,2026-05-16,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",51.2,3
+TKT9068,C1038,2026-09-12,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",37.7,1
+TKT9069,C1022,2025-03-24,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,4.2,1
+TKT9070,C1073,2024-05-20,Email,App crashes every time I try to pay my installment via UPI.,12.3,1
+TKT9071,C1241,2025-04-06,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",7.7,3
+TKT9072,C1154,2024-06-15,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,9.2,3
+TKT9073,C1237,2024-06-19,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,8.1,1
+TKT9074,C1005,2024-12-02,Email,App crashes every time I try to pay my installment via UPI.,31.5,4
+TKT9075,C1221,2024-09-30,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",10.8,4
+TKT9076,C1086,2026-03-13,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",13.4,1
+TKT9077,C1177,2026-05-27,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,72.8,2
+TKT9078,C1259,2025-07-19,Phone,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",1.1,5
+TKT9079,C1220,2024-06-29,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,12.0,2
+TKT9080,C1038,2024-07-12,Email,"Want to close my account, customer care is not replying on chat since 3 days.",26.8,4
+TKT9081,C1142,2026-05-27,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",2.9,2
+TKT9082,C1235,2026-02-18,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",17.0,4
+TKT9083,C1203,2025-03-06,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,4.9,4
+TKT9084,C1294,2024-11-12,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",36.4,4
+TKT9085,C1172,2026-01-26,In-App Chat,App crashes every time I try to pay my installment via UPI.,7.1,5
+TKT9086,C1125,2026-05-07,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,7.2,5
+TKT9087,C1065,2026-07-23,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,16.4,3
+TKT9088,C1281,2024-08-27,Email,"EMI date is on 5th, salary comes on 10th, need due date change option.",3.7,1
+TKT9089,C1272,2024-04-17,Phone,Paid full due yesterday but status still shows overdue and credit limit frozen.,6.0,2
+TKT9090,C1244,2025-10-20,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",9.7,4
+TKT9091,C1015,2026-08-14,Email,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",7.9,3
+TKT9092,C1226,2024-03-19,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",13.4,1
+TKT9093,C1131,2024-04-15,Phone,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",16.5,1
+TKT9094,C1195,2025-05-25,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,15.1,4
+TKT9095,C1293,2026-08-15,Email,Paid full due yesterday but status still shows overdue and credit limit frozen.,19.1,1
+TKT9096,C1209,2024-04-25,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",6.6,3
+TKT9097,C1113,2026-03-11,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",2.4,4
+TKT9098,C1244,2025-12-17,In-App Chat,App crashes every time I try to pay my installment via UPI.,25.7,3
+TKT9099,C1166,2024-05-31,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,34.2,1
+TKT9100,C1191,2024-05-21,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",5.3,1
+TKT9101,C1257,2026-03-07,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,9.4,1
+TKT9102,C1218,2024-05-18,Email,"Want to close my account, customer care is not replying on chat since 3 days.",12.4,1
+TKT9103,C1275,2025-12-22,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",13.7,3
+TKT9104,C1052,2026-07-21,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",19.4,3
+TKT9105,C1158,2024-12-08,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",0.8,1
+TKT9106,C1055,2025-01-05,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,23.0,1
+TKT9107,C1014,2024-08-07,Email,Paid full due yesterday but status still shows overdue and credit limit frozen.,1.2,1
+TKT9108,C1269,2025-01-10,Phone,"Want to close my account, customer care is not replying on chat since 3 days.",11.4,5
+TKT9109,C1090,2026-07-25,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",31.7,2
+TKT9110,C1027,2025-12-28,In-App Chat,App crashes every time I try to pay my installment via UPI.,10.8,5
+TKT9111,C1089,2024-08-03,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",2.9,5
+TKT9112,C1041,2026-08-05,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,75.6,3
+TKT9113,C1268,2026-02-12,Phone,Paid full due yesterday but status still shows overdue and credit limit frozen.,39.6,4
+TKT9114,C1138,2025-06-11,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",26.6,1
+TKT9115,C1006,2026-09-07,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",9.5,4
+TKT9116,C1242,2026-07-01,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",3.7,1
+TKT9117,C1162,2025-06-05,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",51.1,4
+TKT9118,C1180,2026-07-02,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",13.7,1
+TKT9119,C1297,2024-06-25,Phone,"Want to close my account, customer care is not replying on chat since 3 days.",34.4,4
+TKT9120,C1006,2025-12-26,Email,App crashes every time I try to pay my installment via UPI.,7.5,1
+TKT9121,C1271,2025-02-27,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",7.4,5
+TKT9122,C1272,2026-06-21,Email,Paid full due yesterday but status still shows overdue and credit limit frozen.,76.3,2
+TKT9123,C1156,2025-11-21,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,13.3,3
+TKT9124,C1085,2026-02-09,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,2.7,3
+TKT9125,C1200,2026-08-30,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",4.5,2
+TKT9126,C1010,2025-06-09,Email,"EMI date is on 5th, salary comes on 10th, need due date change option.",11.8,3
+TKT9127,C1138,2026-04-14,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",0.8,5
+TKT9128,C1242,2024-08-31,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,11.2,1
+TKT9129,C1201,2025-12-20,Phone,Paid full due yesterday but status still shows overdue and credit limit frozen.,9.8,5
+TKT9130,C1156,2024-08-13,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,27.2,3
+TKT9131,C1275,2024-05-14,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,7.9,4
+TKT9132,C1225,2026-03-18,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,72.9,2
+TKT9133,C1068,2026-06-04,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,3.6,2
+TKT9134,C1184,2024-11-27,Email,App crashes every time I try to pay my installment via UPI.,16.1,5
+TKT9135,C1195,2026-01-20,Phone,Order cancelled by merchant 10 days ago but EMI is still showing active!,1.7,2
+TKT9136,C1042,2025-07-16,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",23.8,3
+TKT9137,C1151,2026-05-04,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",94.5,1
+TKT9138,C1084,2025-09-14,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",30.8,1
+TKT9139,C1134,2025-10-08,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",14.6,3
+TKT9140,C1298,2025-12-16,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",11.9,4
+TKT9141,C1030,2025-02-06,Phone,App crashes every time I try to pay my installment via UPI.,32.4,3
+TKT9142,C1009,2026-01-29,Email,App crashes every time I try to pay my installment via UPI.,49.5,1
+TKT9143,C1170,2025-11-25,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",81.5,2
+TKT9144,C1290,2026-06-22,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,9.1,2
+TKT9145,C1168,2024-11-06,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",84.6,3
+TKT9146,C1145,2026-05-17,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",3.1,5
+TKT9147,C1228,2026-06-13,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",5.3,4
+TKT9148,C1076,2024-07-08,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,1.7,1
+TKT9149,C1223,2026-04-03,Phone,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",5.7,5
+TKT9150,C1177,2025-02-21,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,26.3,2
+TKT9151,C1189,2026-01-21,Email,Paid full due yesterday but status still shows overdue and credit limit frozen.,34.5,4
+TKT9152,C1046,2025-04-12,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,27.2,1
+TKT9153,C1017,2026-07-09,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",17.9,4
+TKT9154,C1066,2025-07-08,Phone,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",13.0,1
+TKT9155,C1261,2025-11-12,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",22.2,2
+TKT9156,C1123,2025-06-25,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",8.9,1
+TKT9157,C1231,2026-06-28,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",33.1,1
+TKT9158,C1125,2024-05-17,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,20.4,1
+TKT9159,C1112,2025-07-27,Phone,Paid full due yesterday but status still shows overdue and credit limit frozen.,21.5,1
+TKT9160,C1272,2025-01-15,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",13.8,1
+TKT9161,C1081,2026-04-27,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",39.0,4
+TKT9162,C1246,2024-12-15,Phone,App crashes every time I try to pay my installment via UPI.,5.2,1
+TKT9163,C1215,2024-12-22,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",8.6,3
+TKT9164,C1235,2026-01-10,Phone,"Want to close my account, customer care is not replying on chat since 3 days.",27.1,1
+TKT9165,C1082,2026-03-22,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,12.2,5
+TKT9166,C1294,2025-06-18,Phone,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",39.6,5
+TKT9167,C1076,2024-03-23,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,7.7,1
+TKT9168,C1015,2026-05-15,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",8.3,3
+TKT9169,C1220,2024-08-19,Phone,App crashes every time I try to pay my installment via UPI.,39.5,1
+TKT9170,C1230,2026-06-13,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,11.2,5
+TKT9171,C1265,2025-01-12,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",13.1,3
+TKT9172,C1264,2026-08-25,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",7.3,1
+TKT9173,C1110,2026-05-07,Email,Paid full due yesterday but status still shows overdue and credit limit frozen.,5.8,2
+TKT9174,C1200,2026-07-03,Phone,Order cancelled by merchant 10 days ago but EMI is still showing active!,19.2,1
+TKT9175,C1226,2024-09-09,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,2.3,2
+TKT9176,C1185,2026-01-10,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",38.1,4
+TKT9177,C1031,2026-09-02,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,27.2,2
+TKT9178,C1102,2024-06-26,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,3.8,2
+TKT9179,C1259,2024-03-06,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,21.3,1
+TKT9180,C1099,2026-06-21,Email,"Want to close my account, customer care is not replying on chat since 3 days.",16.6,1
+TKT9181,C1299,2025-06-26,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",3.7,1
+TKT9182,C1285,2024-07-10,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",5.7,4
+TKT9183,C1266,2024-06-01,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,9.5,1
+TKT9184,C1140,2026-04-02,Phone,"Want to close my account, customer care is not replying on chat since 3 days.",21.6,3
+TKT9185,C1286,2025-08-04,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",18.3,2
+TKT9186,C1216,2025-09-14,In-App Chat,App crashes every time I try to pay my installment via UPI.,13.7,1
+TKT9187,C1032,2026-07-09,Phone,Order cancelled by merchant 10 days ago but EMI is still showing active!,26.3,3
+TKT9188,C1088,2024-12-19,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",25.5,2
+TKT9189,C1063,2025-12-01,Phone,"Want to close my account, customer care is not replying on chat since 3 days.",17.3,2
+TKT9190,C1279,2025-03-27,Email,"Want to close my account, customer care is not replying on chat since 3 days.",27.8,3
+TKT9191,C1074,2024-11-04,In-App Chat,App crashes every time I try to pay my installment via UPI.,7.3,3
+TKT9192,C1124,2025-11-04,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,38.4,2
+TKT9193,C1269,2026-06-27,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,17.2,3
+TKT9194,C1285,2025-10-16,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",31.1,4
+TKT9195,C1121,2026-02-01,Phone,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",14.2,1
+TKT9196,C1212,2025-04-21,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",4.4,2
+TKT9197,C1148,2024-07-21,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",14.1,1
+TKT9198,C1078,2024-10-23,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",8.3,1
+TKT9199,C1014,2024-12-12,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,21.5,3
+TKT9200,C1136,2024-12-02,In-App Chat,App crashes every time I try to pay my installment via UPI.,11.6,5
+TKT9201,C1280,2025-03-22,Phone,App crashes every time I try to pay my installment via UPI.,32.6,5
+TKT9202,C1079,2025-03-17,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,20.4,1
+TKT9203,C1243,2025-05-24,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",20.8,2
+TKT9204,C1193,2024-12-16,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",4.4,3
+TKT9205,C1242,2024-08-16,Phone,Paid full due yesterday but status still shows overdue and credit limit frozen.,74.7,1
+TKT9206,C1051,2025-05-17,Phone,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",33.2,4
+TKT9207,C1232,2025-12-16,Email,Paid full due yesterday but status still shows overdue and credit limit frozen.,28.0,4
+TKT9208,C1259,2024-08-31,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",7.2,5
+TKT9209,C1218,2024-04-14,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",13.8,1
+TKT9210,C1206,2026-03-25,Phone,App crashes every time I try to pay my installment via UPI.,2.7,1
+TKT9211,C1120,2026-06-05,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",13.9,4
+TKT9212,C1080,2024-11-23,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",2.8,4
+TKT9213,C1042,2025-06-19,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",14.5,5
+TKT9214,C1021,2024-11-08,Email,Paid full due yesterday but status still shows overdue and credit limit frozen.,18.8,1
+TKT9215,C1010,2025-03-31,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,8.9,3
+TKT9216,C1153,2024-12-14,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",12.4,3
+TKT9217,C1294,2024-09-28,Email,"EMI date is on 5th, salary comes on 10th, need due date change option.",37.5,1
+TKT9218,C1086,2026-01-18,Phone,Order cancelled by merchant 10 days ago but EMI is still showing active!,2.1,3
+TKT9219,C1113,2024-03-21,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",28.2,3
+TKT9220,C1189,2025-01-10,Email,"EMI date is on 5th, salary comes on 10th, need due date change option.",3.4,1
+TKT9221,C1112,2025-09-15,Email,"Want to close my account, customer care is not replying on chat since 3 days.",0.7,1
+TKT9222,C1175,2025-05-12,Phone,"Want to close my account, customer care is not replying on chat since 3 days.",3.7,3
+TKT9223,C1004,2025-04-27,Phone,App crashes every time I try to pay my installment via UPI.,26.1,2
+TKT9224,C1222,2024-10-19,Email,App crashes every time I try to pay my installment via UPI.,9.3,5
+TKT9225,C1221,2024-07-01,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",37.1,2
+TKT9226,C1171,2026-07-22,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",13.4,1
+TKT9227,C1213,2025-11-02,In-App Chat,App crashes every time I try to pay my installment via UPI.,0.4,5
+TKT9228,C1253,2024-09-30,Email,"Want to close my account, customer care is not replying on chat since 3 days.",22.7,5
+TKT9229,C1124,2026-09-08,Phone,App crashes every time I try to pay my installment via UPI.,2.1,1
+TKT9230,C1128,2026-06-17,Email,"EMI date is on 5th, salary comes on 10th, need due date change option.",28.0,4
+TKT9231,C1213,2025-12-07,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,3.3,1
+TKT9232,C1112,2026-06-08,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,7.6,1
+TKT9233,C1085,2026-02-28,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",25.8,1
+TKT9234,C1004,2025-10-21,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",55.5,1
+TKT9235,C1065,2026-05-01,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",8.4,4
+TKT9236,C1120,2024-04-09,In-App Chat,App crashes every time I try to pay my installment via UPI.,31.8,4
+TKT9237,C1243,2026-03-22,Phone,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",3.8,5
+TKT9238,C1137,2025-01-26,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,29.6,4
+TKT9239,C1247,2025-12-08,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,19.3,2
+TKT9240,C1045,2024-08-29,Phone,"Want to close my account, customer care is not replying on chat since 3 days.",3.9,4
+TKT9241,C1146,2024-11-20,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,6.5,5
+TKT9242,C1176,2026-04-10,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",2.5,4
+TKT9243,C1042,2026-01-23,In-App Chat,App crashes every time I try to pay my installment via UPI.,8.7,4
+TKT9244,C1297,2025-08-15,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",4.1,5
+TKT9245,C1089,2026-07-11,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,18.6,1
+TKT9246,C1218,2025-05-06,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,93.7,4
+TKT9247,C1228,2024-09-12,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",0.2,5
+TKT9248,C1298,2026-02-22,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",14.0,5
+TKT9249,C1291,2025-07-22,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,15.3,1
+TKT9250,C1067,2025-05-21,Phone,Order cancelled by merchant 10 days ago but EMI is still showing active!,44.2,3
+TKT9251,C1251,2025-08-10,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",12.7,4
+TKT9252,C1041,2024-09-18,Phone,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",14.1,1
+TKT9253,C1099,2026-07-23,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,11.5,3
+TKT9254,C1079,2026-02-28,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",5.6,1
+TKT9255,C1199,2025-10-26,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",1.0,2
+TKT9256,C1147,2024-07-11,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",9.5,2
+TKT9257,C1106,2024-07-17,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",1.0,3
+TKT9258,C1193,2025-12-29,Email,"Want to close my account, customer care is not replying on chat since 3 days.",14.4,2
+TKT9259,C1122,2025-07-06,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,6.6,3
+TKT9260,C1077,2026-06-25,Email,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",13.7,2
+TKT9261,C1112,2024-05-09,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",2.6,1
+TKT9262,C1297,2026-05-25,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,48.6,1
+TKT9263,C1170,2024-03-15,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,40.5,1
+TKT9264,C1006,2026-03-17,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,3.8,3
+TKT9265,C1197,2024-09-28,Phone,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",7.6,4
+TKT9266,C1098,2026-05-11,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",17.1,1
+TKT9267,C1230,2024-04-29,Phone,"Want to close my account, customer care is not replying on chat since 3 days.",1.8,1
+TKT9268,C1168,2024-11-07,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",7.9,4
+TKT9269,C1297,2025-05-20,Email,"Want to close my account, customer care is not replying on chat since 3 days.",5.2,2
+TKT9270,C1265,2024-03-02,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",44.5,5
+TKT9271,C1008,2026-03-18,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",34.5,4
+TKT9272,C1172,2025-01-30,Phone,Paid full due yesterday but status still shows overdue and credit limit frozen.,15.6,2
+TKT9273,C1195,2024-03-19,In-App Chat,App crashes every time I try to pay my installment via UPI.,13.2,2
+TKT9274,C1269,2025-09-12,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",48.1,3
+TKT9275,C1019,2024-05-17,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,48.5,1
+TKT9276,C1049,2025-06-15,Phone,"Want to close my account, customer care is not replying on chat since 3 days.",62.7,1
+TKT9277,C1158,2024-03-28,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,2.4,1
+TKT9278,C1066,2025-09-11,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,3.2,4
+TKT9279,C1059,2025-10-29,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",20.3,3
+TKT9280,C1159,2024-08-12,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,14.0,1
+TKT9281,C1271,2025-06-01,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,0.3,4
+TKT9282,C1121,2026-07-25,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",1.2,2
+TKT9283,C1254,2024-08-23,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,39.4,3
+TKT9284,C1261,2025-10-06,In-App Chat,App crashes every time I try to pay my installment via UPI.,36.6,1
+TKT9285,C1135,2026-07-16,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",8.0,3
+TKT9286,C1274,2024-03-29,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",39.9,5
+TKT9287,C1056,2025-12-29,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",16.2,1
+TKT9288,C1096,2026-06-04,Phone,App crashes every time I try to pay my installment via UPI.,29.5,2
+TKT9289,C1114,2026-05-25,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,10.0,1
+TKT9290,C1028,2024-12-04,Email,"Want to close my account, customer care is not replying on chat since 3 days.",2.2,1
+TKT9291,C1002,2024-12-08,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,10.2,2
+TKT9292,C1212,2025-06-22,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,11.0,4
+TKT9293,C1068,2025-08-01,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",14.4,5
+TKT9294,C1128,2024-12-30,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,2.0,1
+TKT9295,C1024,2026-01-23,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",85.6,3
+TKT9296,C1253,2024-06-17,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",5.0,3
+TKT9297,C1230,2025-01-18,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",4.0,3
+TKT9298,C1176,2024-09-22,Email,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",13.5,2
+TKT9299,C1221,2024-10-20,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,13.9,1
+TKT9300,C1036,2025-06-01,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",10.4,3
+TKT9301,C1002,2024-09-03,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,26.6,2
+TKT9302,C1274,2025-06-25,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,13.1,4
+TKT9303,C1177,2026-09-08,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,16.9,4
+TKT9304,C1264,2025-04-11,Phone,Paid full due yesterday but status still shows overdue and credit limit frozen.,23.2,1
+TKT9305,C1186,2026-06-19,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",0.5,1
+TKT9306,C1015,2025-07-22,Email,App crashes every time I try to pay my installment via UPI.,15.2,5
+TKT9307,C1279,2026-07-17,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,38.8,3
+TKT9308,C1194,2025-08-02,Email,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",0.3,5
+TKT9309,C1198,2024-04-22,Email,App crashes every time I try to pay my installment via UPI.,9.4,1
+TKT9310,C1064,2025-04-02,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,46.9,3
+TKT9311,C1290,2024-09-15,Phone,App crashes every time I try to pay my installment via UPI.,7.8,3
+TKT9312,C1018,2025-03-26,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,11.0,5
+TKT9313,C1064,2025-12-09,Phone,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",71.9,1
+TKT9314,C1251,2026-04-10,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",4.0,1
+TKT9315,C1017,2026-06-24,Phone,"Want to close my account, customer care is not replying on chat since 3 days.",1.2,2
+TKT9316,C1141,2026-08-30,Email,App crashes every time I try to pay my installment via UPI.,35.3,5
+TKT9317,C1245,2025-07-11,Phone,"Want to close my account, customer care is not replying on chat since 3 days.",36.5,5
+TKT9318,C1290,2024-08-19,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,11.5,5
+TKT9319,C1087,2024-05-25,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,13.0,5
+TKT9320,C1199,2025-09-09,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,32.5,1
+TKT9321,C1161,2026-07-06,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",24.1,1
+TKT9322,C1140,2024-09-02,Phone,App crashes every time I try to pay my installment via UPI.,5.5,1
+TKT9323,C1076,2024-08-03,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",0.3,2
+TKT9324,C1019,2025-07-06,Email,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",11.8,4
+TKT9325,C1050,2026-08-27,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",35.3,5
+TKT9326,C1232,2025-08-03,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,40.7,1
+TKT9327,C1295,2025-11-17,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,56.3,3
+TKT9328,C1012,2025-12-26,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,38.1,5
+TKT9329,C1015,2024-07-08,Phone,App crashes every time I try to pay my installment via UPI.,15.6,2
+TKT9330,C1028,2026-06-21,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,10.6,1
+TKT9331,C1292,2024-05-20,Email,"Want to close my account, customer care is not replying on chat since 3 days.",26.8,2
+TKT9332,C1250,2025-03-19,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",24.2,2
+TKT9333,C1098,2026-05-11,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,13.9,3
+TKT9334,C1039,2025-12-19,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,1.6,2
+TKT9335,C1038,2024-12-20,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",46.9,1
+TKT9336,C1300,2024-11-24,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",10.9,5
+TKT9337,C1179,2025-12-05,Phone,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",8.1,3
+TKT9338,C1097,2025-09-13,Phone,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",17.9,2
+TKT9339,C1282,2025-08-17,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,20.2,5
+TKT9340,C1238,2025-03-13,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",4.3,1
+TKT9341,C1164,2025-03-11,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,32.6,1
+TKT9342,C1097,2024-05-27,Email,"EMI date is on 5th, salary comes on 10th, need due date change option.",6.2,4
+TKT9343,C1257,2026-09-11,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,3.7,1
+TKT9344,C1262,2025-11-14,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",9.4,4
+TKT9345,C1293,2024-06-19,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,23.6,1
+TKT9346,C1258,2025-10-05,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",60.6,1
+TKT9347,C1249,2024-08-01,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",29.8,3
+TKT9348,C1245,2025-06-06,In-App Chat,App crashes every time I try to pay my installment via UPI.,50.7,1
+TKT9349,C1251,2025-09-20,Phone,Order cancelled by merchant 10 days ago but EMI is still showing active!,2.7,4
+TKT9350,C1123,2026-04-08,Email,"EMI date is on 5th, salary comes on 10th, need due date change option.",1.3,3
+TKT9351,C1169,2024-08-03,Email,App crashes every time I try to pay my installment via UPI.,14.7,5
+TKT9352,C1175,2025-11-15,Email,"EMI date is on 5th, salary comes on 10th, need due date change option.",6.2,4
+TKT9353,C1269,2025-01-12,Phone,Paid full due yesterday but status still shows overdue and credit limit frozen.,31.7,1
+TKT9354,C1204,2025-09-10,Email,"EMI date is on 5th, salary comes on 10th, need due date change option.",20.1,4
+TKT9355,C1066,2024-10-24,Phone,App crashes every time I try to pay my installment via UPI.,63.6,3
+TKT9356,C1059,2025-01-28,Email,"EMI date is on 5th, salary comes on 10th, need due date change option.",5.3,4
+TKT9357,C1219,2024-06-14,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",12.0,4
+TKT9358,C1266,2025-06-25,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",12.5,3
+TKT9359,C1141,2026-01-28,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",4.9,2
+TKT9360,C1236,2025-12-31,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",16.1,3
+TKT9361,C1218,2026-02-08,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",10.5,2
+TKT9362,C1015,2025-03-17,Email,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",10.7,1
+TKT9363,C1138,2026-01-18,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",8.1,3
+TKT9364,C1232,2024-11-16,Phone,"Want to close my account, customer care is not replying on chat since 3 days.",0.3,1
+TKT9365,C1089,2026-05-08,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,13.3,1
+TKT9366,C1077,2024-12-18,Phone,App crashes every time I try to pay my installment via UPI.,7.4,1
+TKT9367,C1136,2025-01-29,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,0.0,3
+TKT9368,C1110,2025-12-15,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",6.6,2
+TKT9369,C1091,2026-05-29,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",5.9,4
+TKT9370,C1190,2026-02-07,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,9.0,2
+TKT9371,C1073,2025-06-19,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",2.5,3
+TKT9372,C1173,2024-10-11,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",12.8,2
+TKT9373,C1035,2026-08-24,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,21.2,3
+TKT9374,C1210,2025-09-06,Phone,Paid full due yesterday but status still shows overdue and credit limit frozen.,17.9,2
+TKT9375,C1298,2025-05-28,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",29.3,5
+TKT9376,C1133,2025-12-23,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",10.8,5
+TKT9377,C1283,2024-12-21,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",13.2,5
+TKT9378,C1198,2025-09-26,Email,App crashes every time I try to pay my installment via UPI.,29.9,5
+TKT9379,C1032,2025-12-02,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,10.0,2
+TKT9380,C1136,2026-04-06,Email,App crashes every time I try to pay my installment via UPI.,21.8,3
+TKT9381,C1248,2025-06-06,Email,App crashes every time I try to pay my installment via UPI.,10.3,4
+TKT9382,C1146,2026-07-03,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,9.7,4
+TKT9383,C1143,2024-09-30,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",25.7,5
+TKT9384,C1234,2025-10-06,Email,App crashes every time I try to pay my installment via UPI.,3.5,4
+TKT9385,C1044,2025-11-06,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",7.4,5
+TKT9386,C1032,2024-08-05,In-App Chat,App crashes every time I try to pay my installment via UPI.,4.6,2
+TKT9387,C1231,2024-11-27,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",8.0,4
+TKT9388,C1028,2026-06-05,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,4.7,4
+TKT9389,C1160,2024-10-24,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",15.6,4
+TKT9390,C1207,2024-12-28,Email,Paid full due yesterday but status still shows overdue and credit limit frozen.,28.8,2
+TKT9391,C1018,2026-08-01,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",27.8,4
+TKT9392,C1103,2025-12-30,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",8.2,5
+TKT9393,C1070,2025-11-11,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",80.8,1
+TKT9394,C1119,2025-08-03,Email,Paid full due yesterday but status still shows overdue and credit limit frozen.,16.2,3
+TKT9395,C1139,2025-01-15,Email,App crashes every time I try to pay my installment via UPI.,9.2,2
+TKT9396,C1160,2024-04-28,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",32.5,5
+TKT9397,C1232,2025-02-21,Email,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",23.6,2
+TKT9398,C1148,2026-02-02,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",24.9,1
+TKT9399,C1243,2025-12-08,In-App Chat,App crashes every time I try to pay my installment via UPI.,3.9,2
+TKT9400,C1035,2024-11-06,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,11.4,3
+TKT9401,C1239,2026-08-08,Email,App crashes every time I try to pay my installment via UPI.,35.6,1
+TKT9402,C1149,2025-05-10,Email,"EMI date is on 5th, salary comes on 10th, need due date change option.",12.6,3
+TKT9403,C1111,2024-07-24,In-App Chat,"EMI date is on 5th, salary comes on 10th, need due date change option.",20.7,5
+TKT9404,C1017,2026-07-07,In-App Chat,App crashes every time I try to pay my installment via UPI.,16.0,5
+TKT9405,C1226,2025-02-15,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,33.3,1
+TKT9406,C1140,2025-09-21,Email,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",6.0,5
+TKT9407,C1144,2026-01-18,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",15.4,4
+TKT9408,C1260,2026-05-09,In-App Chat,App crashes every time I try to pay my installment via UPI.,2.4,1
+TKT9409,C1217,2024-10-31,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",21.1,1
+TKT9410,C1162,2025-09-11,Email,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",23.7,1
+TKT9411,C1092,2024-12-26,Phone,Paid full due yesterday but status still shows overdue and credit limit frozen.,0.8,4
+TKT9412,C1174,2025-05-12,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",20.3,1
+TKT9413,C1205,2026-07-16,Email,Paid full due yesterday but status still shows overdue and credit limit frozen.,9.6,1
+TKT9414,C1153,2024-06-08,Phone,Order cancelled by merchant 10 days ago but EMI is still showing active!,2.4,4
+TKT9415,C1103,2026-02-23,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",9.8,3
+TKT9416,C1202,2026-05-23,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",3.9,4
+TKT9417,C1280,2025-06-23,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",9.7,4
+TKT9418,C1065,2025-04-19,Email,"Want to close my account, customer care is not replying on chat since 3 days.",8.7,1
+TKT9419,C1117,2024-08-12,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,24.1,5
+TKT9420,C1153,2026-08-29,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,26.8,1
+TKT9421,C1156,2025-11-28,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,16.8,3
+TKT9422,C1164,2024-12-27,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,0.4,3
+TKT9423,C1082,2024-06-29,Phone,"Want to close my account, customer care is not replying on chat since 3 days.",48.1,1
+TKT9424,C1006,2024-05-27,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,20.9,5
+TKT9425,C1067,2024-10-03,In-App Chat,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",0.6,3
+TKT9426,C1238,2025-09-24,Email,"EMI date is on 5th, salary comes on 10th, need due date change option.",30.8,1
+TKT9427,C1072,2026-05-23,In-App Chat,"Want to close my account, customer care is not replying on chat since 3 days.",4.0,5
+TKT9428,C1095,2024-08-26,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,15.6,3
+TKT9429,C1078,2026-01-31,Phone,App crashes every time I try to pay my installment via UPI.,11.3,4
+TKT9430,C1067,2024-08-10,Phone,"EMI date is on 5th, salary comes on 10th, need due date change option.",9.8,3
+TKT9431,C1176,2025-10-14,Phone,Paid full due yesterday but status still shows overdue and credit limit frozen.,39.7,4
+TKT9432,C1172,2024-08-17,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",10.4,1
+TKT9433,C1255,2024-12-26,Email,"Want to close my account, customer care is not replying on chat since 3 days.",1.4,1
+TKT9434,C1063,2025-03-09,In-App Chat,App crashes every time I try to pay my installment via UPI.,52.8,2
+TKT9435,C1246,2026-02-06,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",45.6,1
+TKT9436,C1192,2024-09-19,In-App Chat,App crashes every time I try to pay my installment via UPI.,20.8,4
+TKT9437,C1071,2024-04-16,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,11.4,2
+TKT9438,C1229,2025-06-06,Phone,"Want to close my account, customer care is not replying on chat since 3 days.",1.8,1
+TKT9439,C1063,2025-12-30,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,28.2,1
+TKT9440,C1297,2025-04-12,Email,Order cancelled by merchant 10 days ago but EMI is still showing active!,1.4,4
+TKT9441,C1245,2024-09-10,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",1.3,4
+TKT9442,C1007,2025-05-01,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,13.9,2
+TKT9443,C1260,2026-04-30,Phone,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",3.1,3
+TKT9444,C1089,2025-01-11,In-App Chat,App crashes every time I try to pay my installment via UPI.,0.1,1
+TKT9445,C1177,2025-06-22,Email,"Auto-debit failed twice but SMS says amount deducted, late fee added unfairly.",9.9,3
+TKT9446,C1204,2025-04-25,In-App Chat,"Hidden processing fee charged on zero-cost EMI checkout, very misleading.",2.7,1
+TKT9447,C1134,2024-11-24,In-App Chat,Order cancelled by merchant 10 days ago but EMI is still showing active!,3.1,3
+TKT9448,C1082,2025-06-24,In-App Chat,Paid full due yesterday but status still shows overdue and credit limit frozen.,1.4,3
+TKT9449,C1021,2026-02-09,Phone,Paid full due yesterday but status still shows overdue and credit limit frozen.,4.1,5

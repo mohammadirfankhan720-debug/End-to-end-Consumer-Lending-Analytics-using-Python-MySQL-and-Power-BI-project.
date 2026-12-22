@@ -1,0 +1,26 @@
+merchant_id,merchant_name,category,commission_rate_pct,onboarding_date
+M101,BrandPartner_1,Health & Wellness,5.91,2023-01-10
+M102,BrandPartner_2,Travel & Bookings,5.1,2023-02-01
+M103,BrandPartner_3,Home & Living,2.8,2023-02-23
+M104,BrandPartner_4,Travel & Bookings,8.83,2023-03-17
+M105,BrandPartner_5,Travel & Bookings,4.01,2023-04-08
+M106,BrandPartner_6,Fashion & Apparels,3.09,2023-04-30
+M107,BrandPartner_7,Home & Living,6.52,2023-05-22
+M108,BrandPartner_8,Home & Living,4.99,2023-06-13
+M109,BrandPartner_9,Home & Living,8.89,2023-07-05
+M110,BrandPartner_10,Travel & Bookings,5.53,2023-07-27
+M111,BrandPartner_11,Health & Wellness,8.09,2023-08-18
+M112,BrandPartner_12,Home & Living,6.92,2023-09-09
+M113,BrandPartner_13,Travel & Bookings,5.43,2023-10-01
+M114,BrandPartner_14,Fashion & Apparels,2.59,2023-10-23
+M115,BrandPartner_15,Health & Wellness,8.62,2023-11-14
+M116,BrandPartner_16,Fashion & Apparels,6.16,2023-12-06
+M117,BrandPartner_17,Health & Wellness,5.01,2023-12-28
+M118,BrandPartner_18,Travel & Bookings,2.6,2024-01-19
+M119,BrandPartner_19,Electronics,4.0,2024-02-10
+M120,BrandPartner_20,Health & Wellness,4.07,2024-03-03
+M121,BrandPartner_21,Fashion & Apparels,6.94,2024-03-25
+M122,BrandPartner_22,Travel & Bookings,6.46,2024-04-16
+M123,BrandPartner_23,Health & Wellness,7.92,2024-05-08
+M124,BrandPartner_24,Electronics,3.63,2024-05-30
+M125,BrandPartner_25,Electronics,5.04,2024-06-21
